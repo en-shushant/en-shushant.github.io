@@ -1,115 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shushant Sigdel — Builder, Kathmandu</title>
-<meta name="description" content="Shushant Sigdel is a director at Envision Analytics in Kathmandu, building HamroSkill and Hamro Talim — software for Nepal's skilled-services and training sectors.">
-<style>
-  :root{
-    --bg:#0d1117; --surface:#161b22; --border:#30363d;
-    --text:#e6edf3; --muted:#9da7b3; --accent:#f0883e; --accent2:#58a6ff;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    background:var(--bg);color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-    line-height:1.65;-webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:760px;margin:0 auto;padding:72px 24px 56px}
-  .kicker{
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    color:var(--accent);font-size:14px;letter-spacing:.04em;margin-bottom:14px;
-  }
-  h1{font-size:clamp(38px,7vw,56px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
-  .role{font-size:clamp(18px,3.4vw,22px);color:var(--muted);margin-top:14px;max-width:620px}
-  .role strong{color:var(--text);font-weight:600}
-  section{margin-top:56px}
-  h2{
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
-    color:var(--muted);margin-bottom:20px;
-  }
-  h2::before{content:"// ";color:var(--accent)}
-  .cards{display:grid;gap:16px}
-  .card{
-    background:var(--surface);border:1px solid var(--border);border-radius:14px;
-    padding:22px 24px;transition:border-color .2s ease,transform .2s ease;
-  }
-  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
-  .card h3{font-size:19px;font-weight:700;margin-bottom:6px}
-  .card h3 a{color:var(--text);text-decoration:none}
-  .card h3 a:hover{color:var(--accent2)}
-  .card p{color:var(--muted);font-size:15.5px}
-  .tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
-  .tag{
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;
-    color:var(--accent2);border:1px solid var(--border);border-radius:999px;
-    padding:3px 11px;background:rgba(88,166,255,.07);
-  }
-  .about p{color:var(--muted);font-size:16.5px;margin-bottom:14px;max-width:640px}
-  .about p strong{color:var(--text);font-weight:600}
-  .links{display:flex;flex-wrap:wrap;gap:12px}
-  .links a{
-    color:var(--text);text-decoration:none;font-weight:600;font-size:15px;
-    border:1px solid var(--border);border-radius:10px;padding:10px 18px;
-    background:var(--surface);transition:border-color .2s ease,color .2s ease;
-  }
-  .links a:hover{border-color:var(--accent);color:var(--accent)}
-  footer{
-    margin-top:72px;padding-top:24px;border-top:1px solid var(--border);
-    color:var(--muted);font-size:13.5px;
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-  }
-  @media (prefers-color-scheme: light){
-    :root{--bg:#ffffff;--surface:#f6f8fa;--border:#d1d9e0;--text:#1f2328;--muted:#59636e;--accent:#bc4c00;--accent2:#0969da}
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1b20">
+  <meta name="description" content="Shushant Sigdel — building useful technology from Kathmandu, Nepal. Director at Envision Analytics, creating Hamro Talim, HamroSkill and Nepali Legal AI.">
+  <meta property="og:title" content="Shushant Sigdel — Building from the Himalayas">
+  <meta property="og:description" content="Technology for real people. Built in Kathmandu, made to reach further.">
+  <title>Shushant Sigdel — Building from the Himalayas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#102a2b;--muted:#61716e;--cream:#f6f6f0;--jade:#a9d5bb;--line:#d9e0da;--green:#143b35;--orange:#f1ab78;--white:#fff;--serif:Georgia,'Times New Roman',serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}a{color:inherit}button{font:inherit}::selection{background:#a9d5bb;color:#102a2b}
+    .shell{max-width:1260px;margin:auto;padding-left:clamp(22px,5vw,72px);padding-right:clamp(22px,5vw,72px)}
+    .hero{position:relative;min-height:min(830px,100svh);min-height:max(690px,100svh);color:white;overflow:hidden;background:#12272d;isolation:isolate}
+    .mountain-photo{position:absolute;inset:-6% -4%;z-index:-3;background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=2200&q=85');background-size:cover;background-position:center 55%;transform:scale(1.055);animation:arrive 2s ease-out both}
+    .hero:after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,22,30,.86) 0%,rgba(5,22,30,.60) 42%,rgba(5,22,30,.06) 100%),linear-gradient(0deg,rgba(8,25,28,.87) 0%,rgba(8,25,28,.08) 50%,rgba(8,25,28,.44) 100%)}
+    .topnav{display:flex;align-items:center;justify-content:space-between;gap:25px;min-height:112px;position:relative;z-index:4}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-family:Manrope,Arial,sans-serif;letter-spacing:-.06em;font-size:23px}.brandmark{display:block;width:35px;height:34px;flex-shrink:0}.brand small{font-family:'DM Sans',sans-serif;font-size:10px;font-weight:600;letter-spacing:.19em;color:#bad9c5;margin-left:8px;vertical-align:middle}.navlinks{display:flex;gap:34px;align-items:center}.navlinks a{text-decoration:none;font-size:13px;font-weight:600;color:#e9f0ef;transition:color .2s}.navlinks a:hover{color:#c8f5da}.navlinks .navcontact{border:1px solid #ffffff70;padding:11px 17px;border-radius:3px}.navlinks .navcontact:hover{border-color:white}.menu-toggle{display:none;background:none;border:1px solid #ffffff55;color:#fff;border-radius:3px;padding:9px 12px;cursor:pointer}
+    .hero-content{position:relative;z-index:1;min-height:520px;display:flex;justify-content:center;flex-direction:column;padding-top:35px;padding-bottom:112px}.eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:15px}.eyebrow:before{content:"";width:32px;height:1px;background:currentColor}.hero .eyebrow{color:#c2e3cc}.hero h1{font:normal clamp(65px,10vw,136px)/.94 var(--serif);max-width:850px;letter-spacing:-.07em;margin:30px 0 28px;text-wrap:balance}.hero h1 em{font-weight:400;color:#d3e6db}.hero-summary{font-size:clamp(15px,1.55vw,19px);font-weight:450;max-width:495px;color:#e5ece9;line-height:1.85}.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:30px}.primary-link{display:inline-flex;align-items:center;justify-content:center;gap:30px;text-decoration:none;padding:16px 21px;background:#d3e7d4;color:#183b34;font-size:12px;font-weight:800;letter-spacing:.03em;border:1px solid #d3e7d4;transition:transform .2s,background .2s}.primary-link:hover{background:white;transform:translateY(-2px)}.ghost-link{font-size:13px;text-decoration:none;color:#fff;font-weight:600;border-bottom:1px solid #ffffff99;padding-bottom:5px}.ghost-link:hover{border-color:#fff}
+    .hero-bottom{position:absolute;bottom:38px;left:0;right:0;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;color:#e8f1ee;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}.coordinate{display:flex;gap:14px;align-items:center}.coordinate:before{content:"";width:6px;height:6px;background:#cceacc;border-radius:50%;box-shadow:0 0 0 5px #cceacc29}.scroll-line{display:flex;align-items:center;gap:16px}.scroll-line:after{content:"";height:35px;width:1px;background:#ffffff99}
+    .intro{padding-top:125px;padding-bottom:115px;display:grid;grid-template-columns:1fr 1.4fr;gap:12%}.intro .eyebrow{color:#587a6b}.intro h2{font:normal clamp(37px,5.2vw,65px)/1.13 var(--serif);letter-spacing:-.056em;margin:0 0 24px;max-width:690px}.intro h2 em{color:#708e7c}.intro-copy{color:#596b65;max-width:600px;font-size:16px;line-height:1.95;margin:0}.intro-copy strong{color:var(--ink)}
+    .section-dark{background:#102c2b;color:#ecf1e9;padding-top:105px;padding-bottom:120px}.section-header{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:47px}.section-dark .eyebrow{color:#a3c9b3}.section-header h2{font:normal clamp(45px,6vw,78px)/1.05 var(--serif);letter-spacing:-.065em;margin:22px 0 0}.section-note{max-width:240px;font-size:13px;color:#b2c4bb;line-height:1.8}.project-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}.project{display:flex;flex-direction:column;min-height:370px;padding:32px 32px 29px;position:relative;overflow:hidden;text-decoration:none;border:1px solid #ffffff20;transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-5px);border-color:#d4e8d0}.project:focus-visible,.navlinks a:focus-visible,.primary-link:focus-visible,.ghost-link:focus-visible,.link-pill:focus-visible{outline:3px solid #d3e7d4;outline-offset:4px}.project-large{min-height:470px;background:#d5e6d7;color:#14352e}.project-blue{background:#1c464a}.project-forest{background:#244a3e}.project-sand{background:#e5dbcb;color:#18362e}.project .project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;opacity:.85}.project-arrow{display:grid;place-items:center;border:1px solid currentColor;border-radius:50%;height:36px;width:36px;font-size:20px}.project-content{margin-top:auto;position:relative;z-index:2}.project h3{font:normal clamp(34px,4.4vw,55px)/1.08 var(--serif);letter-spacing:-.055em;margin:0 0 12px}.project p{max-width:450px;font-size:14px;line-height:1.75;opacity:.82;margin:0}.project-kpi{display:flex;flex-wrap:wrap;gap:27px;margin-top:30px;border-top:1px solid currentColor;padding-top:17px;border-color:#173d3533}.project-kpi span{font-size:10px;letter-spacing:.07em;text-transform:uppercase}.project-kpi strong{display:block;font-size:23px;letter-spacing:-.045em;font-weight:700;margin-bottom:1px}.project-art{position:absolute;inset:0;pointer-events:none}.project-art svg{position:absolute;width:86%;right:-13%;top:2%;opacity:.34}.project-forest .project-art svg{opacity:.20;width:75%;right:-7%;top:10%}.project-sand .project-art svg{width:68%;opacity:.23;top:8%}.project-grid .project:first-child{grid-row:span 2}.project-grid .project:nth-child(2){min-height:225px}.project-grid .project:nth-child(3){min-height:225px}.footnote{margin:30px 0 0;font-size:12px;color:#adc5b8}
+    .impact{padding-top:135px;padding-bottom:130px;display:grid;grid-template-columns:1fr 1fr;gap:12%}.impact h2{font:normal clamp(43px,5.3vw,70px)/1.14 var(--serif);letter-spacing:-.06em;max-width:510px;margin:21px 0 0}.impact h2 em{color:#628a75}.impact-right p{font-size:16px;line-height:1.95;color:#526861;margin:0 0 18px}.impact-right strong{color:var(--ink)}.little-rule{width:48px;height:2px;background:#87ae96;margin-bottom:25px}.values{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:42px}.value{padding-top:15px;border-top:1px solid var(--line)}.value strong{display:block;font-size:13px;margin-bottom:6px}.value small{display:block;color:#63796e;font-size:12px;line-height:1.75}
+    .contact-section{position:relative;overflow:hidden;background:#d9e7db;padding-top:110px;padding-bottom:118px}.contact-section:before{content:"";position:absolute;width:750px;height:750px;border:1px solid #98b9a27c;border-radius:50%;right:-300px;top:-300px;box-shadow:0 0 0 80px #c4d9ca50,0 0 0 160px #b4d0ba38;pointer-events:none}.contact-section .eyebrow{color:#547a60}.contact-section h2{font:normal clamp(52px,8vw,112px)/1.03 var(--serif);letter-spacing:-.07em;max-width:940px;margin:27px 0 35px;position:relative}.contact-section h2 em{color:#557e67}.contact-section p{max-width:500px;color:#426354;font-size:15px;line-height:1.9;position:relative}.contact-actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:32px;position:relative}.contact-actions a{padding:15px 24px;border:1px solid #355e4b;text-decoration:none;font-size:12px;font-weight:700;transition:transform .2s}.contact-actions a:hover{transform:translateY(-3px)}.contact-actions a:first-child{background:#143b35;color:white}.footer{background:#0b211f;color:#d0dbd5;padding-top:38px;padding-bottom:38px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px}.footer a{color:#d0dbd5;text-decoration:none}.footer .caption{color:#8fac9e}.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    @keyframes arrive{from{opacity:.45;transform:scale(1.13)}to{opacity:1;transform:scale(1.055)}}
+    @media(max-width:750px){.hero{min-height:760px;min-height:100svh}.topnav{min-height:85px}.brand{font-size:20px}.brand small{display:none}.menu-toggle{display:block}.navlinks{display:none;position:absolute;right:22px;top:74px;left:22px;background:#14302d;flex-direction:column;align-items:stretch;gap:0;padding:15px 20px;border:1px solid #ffffff25;box-shadow:0 18px 50px #071e2370}.navlinks.open{display:flex}.navlinks a{padding:13px 0}.navlinks .navcontact{border:0;padding:13px 0}.mountain-photo{background-position:59% center}.hero:after{background:linear-gradient(90deg,#071c25dc 0%,#091e26a6 64%,#071c2544),linear-gradient(0deg,#071c25ce,transparent 70%)}.hero-content{min-height:unset;justify-content:center;min-height:calc(100svh - 95px);padding-top:15px;padding-bottom:115px}.hero h1{font-size:clamp(60px,14vw,98px)}.hero-summary{font-size:15px;line-height:1.8}.scroll-line{display:none}.hero-bottom{bottom:24px}.intro,.impact{grid-template-columns:1fr;gap:30px;padding-top:80px;padding-bottom:85px}.intro h2{font-size:44px}.section-dark{padding-top:78px;padding-bottom:85px}.section-header{align-items:start;flex-direction:column}.section-note{max-width:500px}.project-grid{grid-template-columns:1fr}.project-grid .project:first-child{grid-row:auto}.project,.project-large{min-height:350px}.project-grid .project:nth-child(2),.project-grid .project:nth-child(3){min-height:280px}.project{padding:27px}.impact h2{font-size:48px}.contact-section{padding-top:80px;padding-bottom:90px}.contact-section h2{font-size:clamp(52px,11vw,85px)}.footer{flex-direction:column;align-items:flex-start}.contact-section:before{right:-520px}}
+    @media(max-width:390px){.hero h1{font-size:60px}.cta-row{gap:15px}.primary-link{gap:12px;padding:13px}.project-kpi{gap:16px}.values{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
 </head>
 <body>
-<main class="wrap">
-  <p class="kicker">namaste, i'm</p>
-  <h1>Shushant Sigdel</h1>
-  <p class="role">Director at <strong>Envision Analytics</strong> in Kathmandu, building software for Nepal's skilled-services and training sectors — and training people to use AI while I'm at it.</p>
-
-  <section>
-    <h2>What I'm building</h2>
-    <div class="cards">
-      <article class="card">
-        <h3><a href="https://hamrotalim.com">Hamro Talim</a></h3>
-        <p>A training management system for Nepal's training providers — enrollment through to QR-verified certificates, with employment tracking and citizenship OCR. Used by 51+ partner institutes, with 520+ training programs run and 10,000+ certificates issued.</p>
-        <div class="tags"><span class="tag">edtech</span><span class="tag">ocr</span><span class="tag">nepal</span></div>
-      </article>
-      <article class="card">
-        <h3>HamroSkill</h3>
-        <p>Envision Analytics' flagship: a skilled-services marketplace connecting people who need work done with the skilled professionals who can do it.</p>
-        <div class="tags"><span class="tag">marketplace</span><span class="tag">flagship</span></div>
-      </article>
-      <article class="card">
-        <h3>Nepali Legal AI <span style="color:var(--muted);font-weight:500">(in the lab)</span></h3>
-        <p>A Nepali-language legal assistant fine-tuned on the Kanoon Patrika and Supreme Court Faisala archives, answering with citations to the source rulings.</p>
-        <div class="tags"><span class="tag">llm</span><span class="tag">fine-tuning</span><span class="tag">nepali-nlp</span></div>
-      </article>
-    </div>
-  </section>
-
-  <section class="about">
-    <h2>About</h2>
-    <p>I'm a director at <strong>Envision Analytics Pvt. Ltd.</strong>, a bootstrapped nine-person team in Kathmandu founded in 2024. We build products for problems close to home — training institutes drowning in paper registers, skilled workers who can't be found, legal archives nobody can search.</p>
-    <p>I'm also firm admin at <strong>World Link Technical Training Institute</strong>, where we run on Hamro Talim ourselves and train students in AI and digital marketing. Building the tool and living with it daily keeps us honest.</p>
-    <p>Outside work: I follow the NEPSE market, tinker with self-hosted infrastructure, and collect free tiers the way other people collect stamps.</p>
-  </section>
-
-  <section>
-    <h2>Find me</h2>
-    <div class="links">
-      <a href="https://envisionanalytics.net">Envision Analytics</a>
-      <a href="https://hamrotalim.com">Hamro Talim</a>
-      <a href="mailto:heyshushant@gmail.com">Email</a>
-    </div>
-  </section>
-
-  <footer>shushant.is-a.dev · built in Kathmandu, Nepal</footer>
-</main>
+  <header class="hero" id="top">
+    <div class="mountain-photo" aria-hidden="true"></div>
+    <nav class="topnav shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Shushant Sigdel home"><svg class="brandmark" viewBox="0 0 40 36" fill="none" aria-hidden="true"><path d="M1 31 15.5 4 23 17 29 9 39 31H1Z" stroke="#d3e7d4" stroke-width="2" stroke-linejoin="round"/><path d="m10.2 14.2 5.3 5 3.9-3.5" stroke="#d3e7d4" stroke-width="1.5"/></svg> shushant<span style="color:#bde0c7">.</span><small>NEPAL / 27°43′N</small></a>
+      <button class="menu-toggle" type="button" aria-controls="navlinks" aria-expanded="false" aria-label="Toggle navigation">Menu ☰</button>
+      <div class="navlinks" id="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#approach">Approach</a><a class="navcontact" href="#contact">Let's connect ↗</a></div>
+    </nav>
+    <div class="hero-content shell"><p class="eyebrow">Kathmandu, Nepal · Building with purpose</p><h1>Ideas from<br>the <em>Himalayas.</em></h1><p class="hero-summary">I'm <strong>Shushant Sigdel.</strong> I build practical technology that helps people learn, work, and navigate everyday challenges — from the heart of Nepal.</p><div class="cta-row"><a class="primary-link" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="ghost-link" href="#about">The story behind it ↗</a></div></div>
+    <div class="hero-bottom shell"><span class="coordinate">ROOTED IN NEPAL. BUILDING BEYOND.</span><span class="scroll-line">SCROLL TO EXPLORE</span></div>
+  </header>
+  <main>
+    <section class="intro shell reveal" id="approach" aria-labelledby="approach-title"><p class="eyebrow">01 / My philosophy</p><div><h2 id="approach-title">Good technology begins <em>close to home.</em></h2><p class="intro-copy">The most meaningful ideas often come from problems we know firsthand. At <strong>Envision Analytics</strong>, I'm working with a bootstrapped Kathmandu team to make technology more accessible, useful, and grounded in the communities it serves.</p></div></section>
+    <section class="section-dark" id="work" aria-labelledby="work-title"><div class="shell"><div class="section-header reveal"><div><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Things we're building.</h2></div><p class="section-note">Real problems. Thoughtful solutions. Products designed for the people who use them.</p></div><div class="project-grid">
+      <a class="project project-large reveal" href="https://hamrotalim.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Hamro Talim website"><div class="project-art" aria-hidden="true"><svg viewBox="0 0 550 400" fill="none"><path d="M50 300 196 59 281 205 357 106 525 342" stroke="currentColor" stroke-width="2"/><path d="M-30 350 144 114 260 300 365 167 575 385" stroke="currentColor" stroke-width="2"/><path d="m155 100 43 48 34-29M329 146l37 35 32-22" stroke="currentColor" stroke-width="2"/></svg></div><div class="project-top"><span>01 / Education infrastructure</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-content"><h3>Hamro Talim.</h3><p>From enrollment to QR-verified certificates. A training management platform helping Nepal's institutes run smarter, track outcomes, and create opportunity.</p><div class="project-kpi"><span><strong>51+</strong>partner institutes</span><span><strong>520+</strong>training programs</span><span><strong>10k+</strong>certificates issued</span></div></div></a>
+      <article class="project project-blue reveal"><div class="project-art" aria-hidden="true"><svg viewBox="0 0 400 200" fill="none"><circle cx="270" cy="50" r="90" stroke="currentColor"/><circle cx="270" cy="50" r="62" stroke="currentColor"/><circle cx="270" cy="50" r="35" stroke="currentColor"/><path d="M0 180 270 50 400 180" stroke="currentColor"/></svg></div><div class="project-top"><span>02 / Skilled services</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-content"><h3>HamroSkill.</h3><p>A marketplace connecting people who need work done with skilled professionals who can get it done.</p></div></article>
+      <article class="project project-forest reveal"><div class="project-art" aria-hidden="true"><svg viewBox="0 0 450 260" fill="none"><path d="M30 50h270M30 78h220M30 106h285M30 134h250M30 162h300M30 190h200" stroke="currentColor" stroke-width="3"/><circle cx="300" cy="130" r="90" stroke="currentColor" stroke-width="2"/></svg></div><div class="project-top"><span>03 / Language & artificial intelligence</span><span class="project-arrow" aria-hidden="true">⌁</span></div><div class="project-content"><h3>Nepali Legal AI.</h3><p>In the lab: a Nepali-language legal assistant designed to answer with citations from judicial archives.</p></div></article>
+    </div><p class="footnote">Projects and figures preserved from Shushant's existing portfolio. Nepali Legal AI remains a work in progress.</p></div></section>
+    <section class="impact shell" id="about" aria-labelledby="about-title"><div class="reveal"><p class="eyebrow">03 / Beyond the code</p><h2 id="about-title">A builder with <em>both feet on the ground.</em></h2></div><div class="impact-right reveal"><div class="little-rule"></div><p>I'm a director at <strong>Envision Analytics Pvt. Ltd.</strong>, a bootstrapped nine-person team founded in Kathmandu in 2024. We're building tools for challenges that matter here — training institutions buried in paperwork, skilled professionals who need to be discovered, and legal knowledge that should be easier to find.</p><p>As firm admin at <strong>World Link Technical Training Institute</strong>, I use Hamro Talim in the real world and train students in AI and digital marketing. That connection between building and using is what keeps the work honest.</p><p>When I'm not working, I'm following the NEPSE market, experimenting with self-hosted infrastructure, or making the most of a good free tier.</p><div class="values"><div class="value"><strong>Local insight</strong><small>Built around needs that people experience every day.</small></div><div class="value"><strong>Practical engineering</strong><small>Useful solutions first; complexity only when it helps.</small></div></div></div></section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="shell reveal"><p class="eyebrow">04 / Get in touch</p><h2 id="contact-title">Let's build<br><em>something meaningful.</em></h2><p>Have a problem worth solving, an idea worth exploring, or just want to talk about technology in Nepal? I'd love to hear from you.</p><div class="contact-actions"><a href="mailto:heyshushant@gmail.com">Start a conversation ↗</a><a href="https://envisionanalytics.net" target="_blank" rel="noopener noreferrer">Explore Envision Analytics ↗</a></div></div></section>
+  </main>
+  <footer class="footer shell"><a href="#top">SHUSHANT SIGDEL <span aria-hidden="true">↑</span></a><span class="caption">BUILT WITH PURPOSE · KATHMANDU, NEPAL</span><a href="https://hamrotalim.com" target="_blank" rel="noopener noreferrer">HAMRO TALIM ↗</a></footer>
+  <script>
+    const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('.navlinks');
+    menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close ×':'Menu ☰'});
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu ☰'}));
+    if('IntersectionObserver'in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e))}else{document.querySelectorAll('.reveal').forEach(e=>e.classList.add('visible'))}
+  </script>
 </body>
 </html>
