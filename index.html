@@ -145,6 +145,7 @@
     .reveal{opacity:1;transform:none}
   }
 </style>
+<noscript><style>.reveal{opacity:1;transform:none}.kicker{width:auto;border-right:none}</style></noscript>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"></div>
@@ -154,9 +155,9 @@
   <p class="role">Director at <strong>Envision Analytics</strong> in Kathmandu, building software for Nepal's skilled-services and training sectors — and training people to use AI while I'm at it.</p>
 
   <div class="stats reveal">
-    <div class="stat"><b data-count="51" data-suffix="+">0</b><span>partner institutes</span></div>
-    <div class="stat"><b data-count="520" data-suffix="+">0</b><span>training programs</span></div>
-    <div class="stat"><b data-count="10284" data-suffix="+">0</b><span>certificates issued</span></div>
+    <div class="stat"><b data-count="51" data-suffix="+">51+</b><span>partner institutes</span></div>
+    <div class="stat"><b data-count="520" data-suffix="+">520+</b><span>training programs</span></div>
+    <div class="stat"><b data-count="10284" data-suffix="+">10,284+</b><span>certificates issued</span></div>
   </div>
 
   <section>
@@ -231,7 +232,7 @@
       if(e.isIntersecting){ countUp(e.target); cio.unobserve(e.target); }
     });
   }, {threshold:.4});
-  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+  document.querySelectorAll('[data-count]').forEach(function(el){ if(!reduced) el.textContent = '0'; cio.observe(el); });
 
   // Card spotlight follows the cursor
   if(!reduced){
